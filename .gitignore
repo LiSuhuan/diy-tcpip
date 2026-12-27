@@ -1,0 +1,22 @@
+# Build outputs
+build/
+cmake-build-*/
+Debug/
+Release/
+x64/
+.vs/
+*.exe
+*.pdb
+*.ilk
+*.obj
+*.tlog
+*.log
+*.ipch
+*.VC.db
+*.VC.opendb
+*.user
+
+# OS / Editor temporary files
+.DS_Store
+Thumbs.db
+*.swp
